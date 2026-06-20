@@ -1,0 +1,9 @@
+case_id,name,age,gender,province,district,city,last_seen_date,last_seen_location,father_name,contact_number,status,reported_to,description,photo_path
+PMCF-2025-001,Ali Hassan,8,Male,Sindh,Dadu,Johi,2025-03-15,"Near Government School, Johi",Hassan Ahmed,0300-1234567,Searching,Roshni Helpline,"Dark complexion, black hair, wearing blue shirt",photos/case_001.jpg
+PMCF-2025-002,Sara Bibi,6,Female,Punjab,Lahore,Lahore City,2025-04-02,"Anarkali Bazaar, Lahore",Muhammad Akram,0321-9876543,Searching,ZARRA Alert,"Fair complexion, brown hair, wearing pink dress",photos/case_002.jpg
+PMCF-2025-003,Ahmed Khan,10,Male,KPK,Swat,Mingora,2025-02-20,"Main Bazaar, Mingora",Khan Muhammad,0333-5556789,Found,Zainab Alert,"Medium complexion, black hair, wearing grey shalwar kameez",photos/case_003.jpg
+PMCF-2025-004,Fatima Noor,7,Female,Balochistan,Quetta,Quetta City,2025-05-10,"Liaquat Bazaar, Quetta",Noor Ahmed,0344-1112233,Searching,CPLC,"Fair complexion, long black hair, wearing white frock",photos/case_004.jpg
+PMCF-2025-005,Usman Ali,9,Male,Sindh,Karachi,Karachi City,2025-04-28,"Saddar Area, Karachi",Ali Muhammad,0312-7778899,Searching,Roshni Helpline,"Dark complexion, short black hair, wearing red t-shirt",photos/case_005.jpg
+PMCF-2025-006,Zainab Hussain,5,Female,Punjab,Faisalabad,Faisalabad City,2025-06-01,"Clock Tower Chowk, Faisalabad",Hussain Nawaz,0301-4445566,Searching,ZARRA Alert,"Fair complexion, curly hair, wearing yellow dress",photos/case_006.jpg
+PMCF-2025-007,Hassan Raza,11,Male,Sindh,Sukkur,Sukkur City,2025-03-30,Sukkur Barrage Area,Raza Ali,0315-2223344,Searching,Roshni Helpline,"Medium complexion, black hair, wearing green shirt",photos/case_007.jpg
+PMCF-2025-008,Aisha Malik,8,Female,KPK,Peshawar,Peshawar City,2025-05-22,"Qissa Khwani Bazaar, Peshawar",Malik Zafar,0346-8889900,Searching,Zainab Alert,"Fair complexion, brown eyes, wearing blue frock",photos/case_008.jpg
